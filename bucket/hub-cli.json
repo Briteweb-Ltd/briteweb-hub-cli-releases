@@ -1,19 +1,19 @@
 {
-    "version": "0.2.1",
+    "version": "0.2.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Briteweb-Ltd/briteweb-hub-cli-releases/releases/download/v0.2.1/hub-cli_0.2.1_windows_amd64.zip",
+            "url": "https://github.com/Briteweb-Ltd/briteweb-hub-cli-releases/releases/download/v0.2.2/hub-cli_0.2.2_windows_amd64.zip",
             "bin": [
                 "hub-cli.exe"
             ],
-            "hash": "2af9ee032522f4dd784e5f6ae3c59ee5d0ec887b02eacd7891d372716e5354ad"
+            "hash": "314a658624db0ec3219426d6973a8a7b1560e686d5a914bf8dc05d87a3b475ed"
         },
         "arm64": {
-            "url": "https://github.com/Briteweb-Ltd/briteweb-hub-cli-releases/releases/download/v0.2.1/hub-cli_0.2.1_windows_arm64.zip",
+            "url": "https://github.com/Briteweb-Ltd/briteweb-hub-cli-releases/releases/download/v0.2.2/hub-cli_0.2.2_windows_arm64.zip",
             "bin": [
                 "hub-cli.exe"
             ],
-            "hash": "df6fad69d0de3ea1d35108e0c93f693674de1b885cbafc8d7e26fa789b44580b"
+            "hash": "a66ea02f90676c9bc86f6ee3618031e61ae49b9ba3818a995eb746e59018581d"
         }
     },
     "homepage": "https://github.com/Briteweb-Ltd/briteweb-hub-cli-releases",
